@@ -1,0 +1,30 @@
+DROP TABLE IF EXISTS international_departures;
+
+CREATE TABLE international_departures (
+    data_date DATE,
+    year INTEGER,
+    month INTEGER,
+    us_gateway_airport_id INTEGER,
+    us_gateway_airport TEXT,
+    us_gateway_world_area_code INTEGER,
+    foreign_airport_id INTEGER,
+    foreign_airport TEXT,
+    foreign_world_area_code INTEGER,
+    airline_id INTEGER,
+    carrier TEXT,
+    carrier_group INTEGER,
+    operation_type TEXT,
+    scheduled_departures INTEGER,
+    charter_departures INTEGER,
+    total_departures INTEGER,
+    route_id TEXT,
+    airport_pair TEXT,
+    scheduled_share NUMERIC,
+    charter_share NUMERIC,
+    month_name TEXT,
+    quarter INTEGER,
+    departure_volume_category TEXT,
+    congestion_proxy_score INTEGER,
+    is_peak_travel_month INTEGER,
+    route_reliability_proxy_score NUMERIC
+);

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: airline_ops
+    schema: public
+    tables:
+      - name: international_departures
+        description: "Cleaned DOT International Report Departures data loaded into PostgreSQL."

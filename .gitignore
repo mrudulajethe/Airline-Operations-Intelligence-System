@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.airflow_venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.airflow
+
+# Data files
+data/raw/
+data/processed/
+data/sample/
+*.csv
+*.parquet
+*.xlsx
+
+# Models and generated reports
+models/*.joblib
+models/*.pkl
+reports/model_metrics.txt
+reports/visuals/
+
+# Airflow local files
+airflow/
+logs/
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# dbt generated files
+dbt_airline_ops/target/
+dbt_airline_ops/dbt_packages/
+dbt_airline_ops/logs/
+
+# Docker / system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/

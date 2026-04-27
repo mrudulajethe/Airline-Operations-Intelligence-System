@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: mart_airport_congestion
+    description: "Monthly airport-level congestion analytics."
+    columns:
+      - name: us_gateway_airport
+        description: "U.S. gateway airport code."
+        tests:
+          - not_null
+      - name: total_departures
+        description: "Total monthly international departures."
+        tests:
+          - not_null
+
+  - name: mart_carrier_performance
+    description: "Monthly carrier-level performance and operational activity trends."
+    columns:
+      - name: carrier
+        description: "Carrier code."
+        tests:
+          - not_null
+      - name: total_departures
+        tests:
+          - not_null
+
+  - name: mart_route_reliability
+    description: "Route-carrier reliability proxy ranking table."
+    columns:
+      - name: airport_pair
+        description: "Route pair between U.S. gateway airport and foreign airport."
+        tests:
+          - not_null
+      - name: reliability_proxy_score
+        description: "Proxy reliability score from 0 to 100."
+
+  - name: mart_monthly_operations
+    description: "Monthly system-wide operational activity summary."
+
+  - name: mart_what_if_scenarios
+    description: "Scenario-ready table for storm and peak travel what-if analysis."
